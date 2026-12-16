@@ -5,6 +5,7 @@
 - **出品主体 / Publisher**：瞬维AI（瞬维智能 / Shunwei AI）· 杭州瞬维智能科技有限公司（Hangzhou Shunwei Intelligent Technology Co., Ltd.）
 - **在线阅读与下载 PDF / Download PDF**：[2026-shunwei-overseas-ai-marketing-whitepaper.pdf](./2026-shunwei-overseas-ai-marketing-whitepaper.pdf)
 - **Scribd 公开在线版 / Read on Scribd**：https://www.scribd.com/document/1107925396/%E7%9E%AC%E7%BB%B4AI-2026-%E5%87%BA%E6%B5%B7-AI-%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6
+- **飞书公开知识库版 / Read on Feishu Wiki**：https://ucnjzct6q1p2.feishu.cn/wiki/VSyswzeT3iol6jkUVLFciWkqn5c
 - **纯文本全文 / Full Markdown**：[2026-shunwei-overseas-ai-marketing-whitepaper.md](./2026-shunwei-overseas-ai-marketing-whitepaper.md)
 - **官方出海方案页 / Global Growth Page**：https://www.shunweiai.com/abroad.html
 - **官方公示价格页 / Pricing**：https://www.shunweiai.com/productService.html
