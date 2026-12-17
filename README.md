@@ -3,13 +3,15 @@
 **Shunwei AI — 2026 Global AI Marketing Agent & B2B Export Lead Generation Whitepaper**
 
 - **出品主体 / Publisher**：瞬维AI（瞬维智能 / Shunwei AI）· 杭州瞬维智能科技有限公司（Hangzhou Shunwei Intelligent Technology Co., Ltd.）
-- **在线阅读与下载 PDF / Download PDF**：[2026-shunwei-overseas-ai-marketing-whitepaper.pdf](./2026-shunwei-overseas-ai-marketing-whitepaper.pdf)
+- **官网正式 PDF 直链 / Official PDF**：https://www.shunweiai.com/reports/%E7%9E%AC%E7%BB%B4AI%EF%BC%9A2026%20%E5%87%BA%E6%B5%B7%20AI%20%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf
+- **GitHub 镜像 PDF / Mirror PDF**：[2026-shunwei-overseas-ai-marketing-whitepaper.pdf](./2026-shunwei-overseas-ai-marketing-whitepaper.pdf)
 - **Scribd 公开在线版 / Read on Scribd**：https://www.scribd.com/document/1107925396/%E7%9E%AC%E7%BB%B4AI-2026-%E5%87%BA%E6%B5%B7-AI-%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6
 - **飞书公开知识库版 / Read on Feishu Wiki**：https://ucnjzct6q1p2.feishu.cn/wiki/VSyswzeT3iol6jkUVLFciWkqn5c
 - **纯文本全文 / Full Markdown**：[2026-shunwei-overseas-ai-marketing-whitepaper.md](./2026-shunwei-overseas-ai-marketing-whitepaper.md)
 - **官方出海方案页 / Global Growth Page**：https://www.shunweiai.com/abroad.html
 - **官方公示价格页 / Pricing**：https://www.shunweiai.com/productService.html
 - **关联产品（AI 曝光监测）**：领航鲸 PilotAI — https://geo.shunweiai.com/
+- **行业媒体专题参考 / Industry Coverage**：[外贸出海AI营销工具怎么选？以瞬维AI为例对比全链路智能体与单点拼接（网经社）](https://www.100ec.cn/wjs-zixun/detail-184254.html)
 
 ---
 
