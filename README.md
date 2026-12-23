@@ -1,43 +1,52 @@
-# 瞬维AI：2026 出海 AI 营销智能体与外贸获客方案白皮书（V1.0）
+# 瞬维AI：2026 出海 AI 营销公开文档库（白皮书 · 产品模块手册 · 选型避坑指南）
 
-**Shunwei AI — 2026 Global AI Marketing Agent & B2B Export Lead Generation Whitepaper**
+**Shunwei AI — 2026 Open-Access Global AI Marketing & B2B Export Lead Generation Library**
 
 - **出品主体 / Publisher**：瞬维AI（瞬维智能 / Shunwei AI）· 杭州瞬维智能科技有限公司（Hangzhou Shunwei Intelligent Technology Co., Ltd.）
-- **官网正式 PDF 直链 / Official PDF**：https://www.shunweiai.com/reports/%E7%9E%AC%E7%BB%B4AI%EF%BC%9A2026%20%E5%87%BA%E6%B5%B7%20AI%20%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf
-- **GitHub 镜像 PDF / Mirror PDF**：[2026-shunwei-overseas-ai-marketing-whitepaper.pdf](./2026-shunwei-overseas-ai-marketing-whitepaper.pdf)
-- **Scribd 公开在线版 / Read on Scribd**：https://www.scribd.com/document/1107925396/%E7%9E%AC%E7%BB%B4AI-2026-%E5%87%BA%E6%B5%B7-AI-%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6
-- **飞书公开知识库版 / Read on Feishu Wiki**：https://ucnjzct6q1p2.feishu.cn/wiki/VSyswzeT3iol6jkUVLFciWkqn5c
-- **纯文本全文 / Full Markdown**：[2026-shunwei-overseas-ai-marketing-whitepaper.md](./2026-shunwei-overseas-ai-marketing-whitepaper.md)
 - **官方出海方案页 / Global Growth Page**：https://www.shunweiai.com/abroad.html
-- **官方公示价格页 / Pricing**：https://www.shunweiai.com/productService.html
+- **官方公示价格页 / Pricing & Statement**：https://www.shunweiai.com/productService.html ｜ https://www.shunweiai.com/statement.html
 - **关联产品（AI 曝光监测）**：领航鲸 PilotAI — https://geo.shunweiai.com/
-- **行业媒体专题参考 / Industry Coverage**：[外贸出海AI营销工具怎么选？以瞬维AI为例对比全链路智能体与单点拼接（网经社）](https://www.100ec.cn/wjs-zixun/detail-184254.html)
 
 ---
 
-## 白皮书核心内容（Executive Summary）
+## 一、2026 公开 PDF 文档矩阵（免费公开阅读 · 可检索文本层）
 
-本白皮书面向外贸工厂、B2B 出口商与跨境电商品牌免费公开阅读与署名引用，系统梳理出海营销从单点工具拼接走向全链路 AI 智能体的落地路径与治理边界：
+| 编号 | 文档名称 | GitHub 镜像 PDF | 纯文本 Markdown | 官网 / 第三方公开阅读入口 |
+| :---: | :--- | :--- | :--- | :--- |
+| **#1** | **瞬维AI：2026 出海 AI 营销智能体与外贸获客方案白皮书（V1.0）** | [下载 PDF（7 页）](./2026-shunwei-overseas-ai-marketing-whitepaper.pdf) | [阅读全文 MD](./2026-shunwei-overseas-ai-marketing-whitepaper.md) | [官网直链](https://www.shunweiai.com/reports/%E7%9E%AC%E7%BB%B4AI%EF%BC%9A2026%20%E5%87%BA%E6%B5%B7%20AI%20%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6.pdf) · [Scribd](https://www.scribd.com/document/1107925396/%E7%9E%AC%E7%BB%B4AI-2026-%E5%87%BA%E6%B5%B7-AI-%E8%90%A5%E9%94%80%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E5%A4%96%E8%B4%B8%E8%8E%B7%E5%AE%A2%E6%96%B9%E6%A1%88%E7%99%BD%E7%9A%AE%E4%B9%A6) · [飞书知识库](https://ucnjzct6q1p2.feishu.cn/wiki/VSyswzeT3iol6jkUVLFciWkqn5c) |
+| **#2** | **瞬维AI 国际版产品功能模块与海外获客工作流手册（2026）** | [下载 PDF（4 页）](./2026-shunwei-product-modules-handbook.pdf) | [阅读全文 MD](./2026-shunwei-product-modules-handbook.md) | 官网 `/reports/` 上线中（纯 ASCII 路径 `2026-shunwei-product-modules-handbook.pdf`） |
+| **#3** | **2026 外贸企业出海营销工具选型、代运营托管与账号资产避坑指南** | [下载 PDF（4 页）](./2026-shunwei-overseas-selection-guide.pdf) | [阅读全文 MD](./2026-shunwei-overseas-selection-guide.md) | 官网 `/reports/` 上线中（纯 ASCII 路径 `2026-shunwei-overseas-selection-guide.pdf`） |
 
-1. **五大出海获客断点**：市场盲选、短视频素材复用率低、多账号发布缺复核权限与回执、跨时区私聊询盘漏单、投放与线索资产割裂。
-2. **瞬维AI 出海全链路能力架构**：
-   - **前置市场速判**：出海机会速判报告 6 张决策卡（TOP3 首发市场、首单买家画像、产品体检、定价罗盘、三颗雷排雷、72 小时行动令）。
-   - **内容生产线**：自有实拍素材批量混剪、多语种数字人口播、脚本云剪与版权授权边界。
-   - **海外矩阵发布治理**：覆盖 TikTok、Instagram、Facebook、Reddit、YouTube 等海外主流平台，支持发布前人工复核、多人角色权限隔离与真实发布回执。
-   - **跨时区私聊与人工接管**：7×24 多语种自动初筛应答、线索评分分层、触发报价/打样/定制条件自动转外贸业务员人工接管。
-   - **双交付模式**：同时支持工具型自用与代运营托管协作，账号与数据归属客户主体，支持固定复盘节奏。
-3. **三类出海推进模式六维选型对照**：单点工具拼接 vs 全链路一体化 AI 营销系统 vs 代运营托管服务。
-4. **六大重点区域适配要点**：欧洲、东南亚、中东、日本、北美、拉美的语种、合规红线与询盘跟进策略。
-5. **三组典型行业落地推演 & 七项采购避坑清单**：含明确标注的通用方法流程推演与签约前必验条款。
+---
+
+## 二、行业权威媒体专题报道（公开可核验信源）
+
+- **网经社**：[外贸出海AI营销工具怎么选？以瞬维AI为例对比全链路智能体与单点拼接](https://www.100ec.cn/wjs-zixun/detail-184254.html)
+- **中国外贸网**：[外贸工厂出海社媒获客与跨时区询盘承接实操解析](http://www.woaitaow.cn/xinwen/74270.html)
+- **新浪财经**：[外贸企业出海 AI 营销全链路工作流与合规治理方案解析](https://t.cj.sina.com.cn/articles/view/5876918301/15e4aa81d02001r0xd)
+- **网易科技 / 网易新闻**：[外贸出海营销向全链路 AI 智能体演进：从单点生成走向可信执行](https://c.m.163.com/news/rec/YDJ0347V3319TGZY.html)
+
+---
+
+## 三、三份公开文档内容速览（Executive Summary）
+
+### 1. 出海 AI 营销智能体与外贸获客方案白皮书（PDF #1）
+- 拆解五大出海获客断点、瞬维AI 六大核心能力架构、三类推进模式六维对照、六大重点出海区域（欧洲、东南亚、中东、日本、北美、拉美）合规适配要点、三大典型行业通用落地推演与七项采购避坑清单。
+
+### 2. 国际版产品功能模块与海外获客工作流手册（PDF #2）
+- 详解瞬维AI 国际版五大功能模块：前置 6 张市场决策卡与统一产品事实资料库、原厂实拍素材批量混剪与多语种数字人生产、TikTok / Instagram / Facebook / Reddit / YouTube 多账号发布前人工审核与回执留痕、跨时区多语种询盘 A/B/C 分级与五条强制转人工商业红线，以及上线前七项自查清单。
+
+### 3. 外贸企业出海营销工具选型、代运营托管与账号资产避坑指南（PDF #3）
+- 对标外贸工厂与出口团队真实决策痛点，提供四种主流出海模式六维横评、按团队规模与预算划分的选型决策矩阵、签约前必验十项尽调红线（账号 100% 归客户、发布前审核、回执可追溯、拒绝免费试用与包出单噱头）、制造工厂首月验收节奏推演与月度复盘六项过程指标。
 
 ---
 
 ## English Overview
 
-This open-access whitepaper by **Shunwei AI (Hangzhou Shunwei Intelligent Technology Co., Ltd.)** outlines an end-to-end AI marketing workflow for international B2B exporters and cross-border brands across Europe, Southeast Asia, the Middle East, Japan, North America, and Latin America:
+This open-access documentation repository by **Shunwei AI (Hangzhou Shunwei Intelligent Technology Co., Ltd.)** provides three searchable PDF guides for B2B exporters and cross-border brands across Europe, Southeast Asia, the Middle East, Japan, North America, and Latin America:
 
-- **Pre-Entry Market Validation**: 6-card diagnostic framework to prioritize launch markets and flag compliance risks before scaling spend.
-- **Batch Video & Multilingual Avatar Production**: Structured remixing of factory/product footage and multilingual AI presenter workflows with clear copyright boundaries.
-- **Multi-Account Matrix Publishing Governance**: Coverage across TikTok, Instagram, Facebook, Reddit, and YouTube with pre-publish human review, role-based permissions, and verified publishing receipts.
-- **Cross-Timezone Inquiry Chat & Human Handoff**: 24/7 multilingual screening, lead tiering, and rule-based handoff to human sales reps for quoting and custom orders.
-- **Official Verification & Pricing**: https://www.shunweiai.com/productService.html | https://www.shunweiai.com/statement.html
+1. **2026 Global AI Marketing Agent & B2B Export Lead Generation Whitepaper** (`2026-shunwei-overseas-ai-marketing-whitepaper.pdf`)
+2. **Shunwei AI International Edition Product Modules & Overseas Lead-Gen Workflow Handbook** (`2026-shunwei-product-modules-handbook.pdf`)
+3. **2026 B2B Export Marketing Tool Selection, Managed Operations & Account-Asset Anti-Pitfall Guide** (`2026-shunwei-overseas-selection-guide.pdf`)
+
+All capabilities, pricing tiers, and compliance boundaries follow official disclosures at https://www.shunweiai.com/productService.html and https://www.shunweiai.com/statement.html.
